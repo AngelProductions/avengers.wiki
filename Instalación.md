@@ -4,4 +4,4 @@
 2. XXXXX
 3. XXXXX
 
-Luego npm install
+Luego npm `install`
